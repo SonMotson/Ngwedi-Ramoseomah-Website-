@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T07:57:04.844863+00:00",
+  "updated": "2026-12-05T20:37:37.673030+00:00",
   "mode": "scheduled-public-source-discovery",
   "items": [
     {
@@ -52,6 +52,7 @@
     }
   ],
   "collection_notes": [
+    "africa: HTTP Error 429: Too Many Requests",
     "trade: HTTP Error 429: Too Many Requests"
   ]
 }
